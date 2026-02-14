@@ -90,4 +90,10 @@ dotown の「粗ドット」スタイルに着想を得た、画像を一切使�
 
 ## As-built Notes
 
-> この欄は実装完了後に更新する。
+- 全 SPC 要件を充足。仕様と実装に差分なし。
+- Req 1: 20 種のアイコンコンポーネントを CSS `box-shadow` で描画。出力は `<span>` + inline style。
+- Req 2: `size` (8-128, default 32) と `color` props でカスタマイズ可能。
+- Req 3: ESM named export + `sideEffects: false` で Tree-shaking 対応。
+- Req 4: TypeScript `.d.ts` 型定義同梱。`PixelIconProps`, `PixelData`, `PixelColor`, `Palette` 型をエクスポート。
+- Req 5: CJS + ESM 両フォーマットで配布。`peerDependencies: react >= 18`。GitHub Actions による CI/CD 設定済み。
+- 追加実装: `createIcon` ファクトリ関数を公開（SPC 範囲外だが DX 向上のため追加）。

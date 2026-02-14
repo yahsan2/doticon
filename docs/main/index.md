@@ -7,6 +7,7 @@
 
 | ID | Title | Status | PRB | Created |
 |----|-------|--------|-----|---------|
+| SPC-0001 | CSS ピクセルアート React コンポーネントライブラリ仕様 | frozen | PRB-0001 | 2026-02-14 |
 
 ## Designs
 
