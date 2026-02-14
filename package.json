@@ -18,6 +18,9 @@
       }
     }
   },
+  "bin": {
+    "dotown": "./dist/cli.js"
+  },
   "files": [
     "dist"
   ],

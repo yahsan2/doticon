@@ -16,7 +16,7 @@
 
 ## Active Plans
 
-| ID | Intent | Status | SPC |
+| ID | Intent | Status | PRB |
 |----|--------|--------|-----|
 
 ## Recent Reports
